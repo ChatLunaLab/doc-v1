@@ -1,0 +1,19 @@
+# 预设系统
+
+预设系统经过多次迭代，最终形成了具有 ChatLuna 特色功能的预设系统，这包括：
+
+- 多条消息组成的多轮提示词
+- 世界书，作者注释与用户输入提示词
+- 强大的渲染模板
+
+预设系统广泛应用在主插件和其他生态插件中（如伪装），强大的渲染模板可以让你的提示词基于变量动态改变某些功能，调用某些函数。
+
+接下来可根据你的需求，自行阅读感兴趣的章节：
+
+- [渲染模板](https://v1.chatluna.chat/guide/preset-system/template.md)
+
+- [使用预设](https://v1.chatluna.chat/guide/preset-system/switch-preset.md)
+
+- [编写预设](https://v1.chatluna.chat/guide/preset-system/write-preset.md)
+
+- [分享预设](https://v1.chatluna.chat/guide/preset-system/share-preset.md)
